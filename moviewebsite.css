@@ -1,0 +1,28 @@
+body{
+    background-color: rgb(235, 235, 235);
+    color: rgb(0, 0, 0);
+    font: 100;
+    text-align: justify;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-left: 300px;
+    margin-right: 300px;
+}
+p{
+    text-align: justify;
+}
+a{
+    color: rgb(255, 0, 0);
+}
+table{
+    border: 1px solid rgb(0, 0, 0);
+    padding: 5px;
+    margin: 5px;
+    border-spacing: 5px;
+    text-size-adjust: 50px;
+}
+ul{
+    text-align: justify;
+}
+.photo{
+    border: 1px solid black;
+}

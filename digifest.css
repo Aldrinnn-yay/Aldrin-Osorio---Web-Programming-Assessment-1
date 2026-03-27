@@ -1,0 +1,41 @@
+body{
+    color: rgb(175, 175, 227);
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 1px;
+    text-align: justify;
+}
+
+.header{
+    background-color: rgb(19, 6, 42); 
+    color: rgb(255, 255, 255);
+    padding: 15px;
+    text-align: center;
+}
+
+footer{
+    text-align: center;
+    background-color:rgb(140, 21, 233) ;
+    font-size: 30px;
+}
+img{
+    border: 1px solid white;
+}
+.left {
+  width: 60%;
+  float: left;
+  padding: 10px;
+}
+
+.right {
+  width: 40%;
+  float: left;
+  padding: 30px;
+}
+
+.row {
+    display: flex;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    padding: 20px;
+}

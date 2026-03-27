@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="petrolcalculator.css" type="text/css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>SUPER DUPER COOL PETROL STATION CALCULATOR</h1>
+
+    <form onsubmit="petrolpricecalculation(event)">
+        <label for="userinputprice">Enter cost of Petrol per Litre: </label>
+        <input type="number" id="price" name="userinputprice" placeholder="Enter Price (min=1.72)">
+        <br>
+        <label for="userinputpetrol">Enter amount of Petrol bought: </label>
+        <input type="number" id="amount" name="userinputpetrol" placeholder="Enter amount">
+        <br>
+        <input type="submit" value="submit" class="button">
+    </form>
+    <br>
+    <p id="totalcostdisplay"></p>
+
+    <script>
+        function petrolpricecalculation(event){
+            event.preventDefault();
+
+            userinputprice = parseFloat(document.getElementById("price").value);
+            userinputpetrol = parseFloat(document.getElementById("amount").value);
+
+            if (userinputprice >= 1.72) {
+                const totalcost = userinputprice * userinputpetrol
+                document.getElementById("totalcostdisplay").textContent =
+                    "TOTAL PRICE:" + totalcost;
+            }
+            else {
+                alert("You entered a price lower than 1.72")
+            }
+        }
+    </script>
+</body>
+</html>

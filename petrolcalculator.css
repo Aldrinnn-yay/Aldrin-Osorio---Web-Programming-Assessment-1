@@ -1,0 +1,22 @@
+body{
+    text-align: center;
+    font-family: monospace;
+    color: rgb(255, 255, 255);
+    background-color: rgb(189, 135, 49);
+    margin: 90px;
+}
+H1{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 70px;
+}
+p{
+    font-size: 30px;
+}
+.button{
+    background-color: rgb(230, 151, 66);
+    color: rgb(255, 255, 255);
+    font-family: monospace;
+    font-size: 20px;
+    border: 1px solid rgb(255, 255, 255);
+    padding: 10px;
+}
